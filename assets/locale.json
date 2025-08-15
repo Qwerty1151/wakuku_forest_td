@@ -1,0 +1,18 @@
+{
+  "ru": {
+    "tower_star": "Стреляющие звёзды",
+    "tower_doll": "Магические куклы",
+    "tower_dragon": "Пружинные драконы",
+    "tower_plush": "Плюшевые стражи",
+    "not_enough": "Недостаточно кристаллов",
+    "place_here": "Нажмите по пню для установки"
+  },
+  "en": {
+    "tower_star": "Star Shooters",
+    "tower_doll": "Mage Dolls",
+    "tower_dragon": "Spring Dragons",
+    "tower_plush": "Plush Guards",
+    "not_enough": "Not enough crystals",
+    "place_here": "Tap a stump to build"
+  }
+}
